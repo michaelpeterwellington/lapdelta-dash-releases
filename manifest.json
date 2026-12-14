@@ -1,8 +1,8 @@
 {
-  "version": "v0.2.16",
-  "url": "https://github.com/michaelpeterwellington/lapdelta-dash-releases/releases/download/v0.2.16/lapdelta-dash-v0.2.16.bin",
-  "sha256": "806ab6673445d2d1cd3449856de31bfc13e4260881f79e41b27c1dbce336306c",
+  "version": "v0.2.17",
+  "url": "https://github.com/michaelpeterwellington/lapdelta-dash-releases/releases/download/v0.2.17/lapdelta-dash-v0.2.17.bin",
+  "sha256": "5aec37aee6b4402f37c6713298e8606744e75f4f09ca37848ea9bf9d381b4b06",
   "size": 2560000,
-  "notes": "LapDelta Dash 0.2.16: set up for a track CB500 out of the box",
+  "notes": "LapDelta Dash 0.2.17: water temperature fixed",
   "min_board_rev": 1
 }
